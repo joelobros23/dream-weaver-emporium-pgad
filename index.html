@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreamweaver Emporium - Your Bespoke Dream Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans antialiased text-gray-100 bg-gray-900">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-purple-900 to-indigo-900 py-4 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="https://images.pexels.com/photos/812794/pexels-photo-812794.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dreamweaver Logo" class="h-10 w-10 rounded-full object-cover">
+                <span class="text-3xl font-extrabold text-white tracking-wider">Dreamweaver Emporium</span>
+            </a>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8">
+                    <li><a href="index.html" class="text-white hover:text-purple-300 transition duration-300 ease-in-out text-lg font-semibold">Home</a></li>
+                    <li><a href="shop.html" class="text-white hover:text-purple-300 transition duration-300 ease-in-out text-lg font-semibold">Shop Dreams</a></li>
+                    <li><a href="custom-dream.html" class="text-white hover:text-purple-300 transition duration-300 ease-in-out text-lg font-semibold">Custom Dream</a></li>
+                    <li><a href="#" class="text-white hover:text-purple-300 transition duration-300 ease-in-out text-lg font-semibold">Subscription</a></li>
+                </ul>
+            </nav>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white focus:outline-none">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu (hidden by default) -->
+        <div id="mobile-menu" class="md:hidden hidden bg-purple-800 pb-4">
+            <ul class="flex flex-col items-center space-y-4 pt-4">
+                <li><a href="index.html" class="text-white hover:text-purple-300 text-xl font-semibold">Home</a></li>
+                <li><a href="shop.html" class="text-white hover:text-purple-300 text-xl font-semibold">Shop Dreams</a></li>
+                <li><a href="custom-dream.html" class="text-white hover:text-purple-300 text-xl font-semibold">Custom Dream</a></li>
+                <li><a href="#" class="text-white hover:text-purple-300 text-xl font-semibold">Subscription</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-cover bg-center h-screen flex items-center justify-center text-center p-4" style="background-image: url('https://images.pexels.com/photos/29445498/pexels-photo-29445498.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');">
+        <div class="absolute inset-0 bg-black opacity-60"></div>
+        <div class="relative z-10 max-w-4xl">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-6 animate-fade-in-up">Craft Your Night, Master Your Dreams</h1>
+            <p class="text-xl md:text-2xl text-purple-200 mb-10 leading-relaxed">Discover a world where dreams are tailored, adventures are real, and slumber is an art. Welcome to Dreamweaver Emporium.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="shop.html" class="px-8 py-4 bg-purple-700 text-white text-xl font-bold rounded-full hover:bg-purple-800 transition duration-300 ease-in-out transform hover:scale-105 shadow-lg">Browse Dream Catalog</a>
+                <a href="custom-dream.html" class="px-8 py-4 bg-indigo-700 text-white text-xl font-bold rounded-full hover:bg-indigo-800 transition duration-300 ease-in-out transform hover:scale-105 shadow-lg">Request Custom Dream</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-gray-800 text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-extrabold text-white mb-12">What We Offer</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Dream Category 1 -->
+                <div class="bg-gray-700 p-8 rounded-lg shadow-xl transform hover:scale-105 transition duration-300 ease-in-out group">
+                    <img src="https://images.pexels.com/photos/6630320/pexels-photo-6630320.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Lucid Adventure" class="w-full h-48 object-cover rounded-md mb-6 opacity-90 group-hover:opacity-100 transition duration-300">
+                    <h3 class="text-2xl font-bold text-white mb-4">Lucid Adventure Dreams</h3>
+                    <p class="text-purple-200 mb-6">Embark on epic quests, fly through starfields, or explore ancient ruins. Our lucid dreams give you full control of your nighttime escapades.</p>
+                    <a href="shop.html#lucid" class="inline-block bg-purple-600 text-white px-6 py-3 rounded-full hover:bg-purple-700 transition duration-300 ease-in-out">Explore Adventures</a>
+                </div>
+                <!-- Dream Category 2 -->
+                <div class="bg-gray-700 p-8 rounded-lg shadow-xl transform hover:scale-105 transition duration-300 ease-in-out group">
+                    <img src="https://images.pexels.com/photos/1632784/pexels-photo-1632784.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Relaxing Slumberscapes" class="w-full h-48 object-cover rounded-md mb-6 opacity-90 group-hover:opacity-100 transition duration-300">
+                    <h3 class="text-2xl font-bold text-white mb-4">Relaxing Slumberscapes</h3>
+                    <p class="text-purple-200 mb-6">Drift into serene landscapes, peaceful melodies, and profound tranquility. Perfect for unwinding after a long day.</p>
+                    <a href="shop.html#relax" class="inline-block bg-indigo-600 text-white px-6 py-3 rounded-full hover:bg-indigo-700 transition duration-300 ease-in-out">Find Your Calm</a>
+                </div>
+                <!-- Dream Category 3 -->
+                <div class="bg-gray-700 p-8 rounded-lg shadow-xl transform hover:scale-105 transition duration-300 ease-in-out group">
+                    <img src="https://images.pexels.com/photos/4276369/pexels-photo-4276369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Bespoke Dream Themes" class="w-full h-48 object-cover rounded-md mb-6 opacity-90 group-hover:opacity-100 transition duration-300">
+                    <h3 class="text-2xl font-bold text-white mb-4">Bespoke Dream Themes</h3>
+                    <p class="text-purple-200 mb-6">Have a specific vision? Our dream weavers can craft a unique dream tailored to your deepest desires and occasions.</p>
+                    <a href="custom-dream.html" class="inline-block bg-purple-600 text-white px-6 py-3 rounded-full hover:bg-purple-700 transition duration-300 ease-in-out">Create My Dream</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="py-20 bg-gradient-to-br from-indigo-900 to-purple-900 text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-extrabold text-white mb-12">How It Works</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="flex flex-col items-center bg-gray-800 p-8 rounded-lg shadow-xl border border-purple-700">
+                    <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center text-white text-3xl font-bold mb-6">1</div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Choose Your Dream</h3>
+                    <p class="text-purple-200">Browse our extensive catalog or define your own custom dream theme.</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 p-8 rounded-lg shadow-xl border border-indigo-700">
+                    <div class="w-20 h-20 bg-indigo-500 rounded-full flex items-center justify-center text-white text-3xl font-bold mb-6">2</div>
+                    <h3 class="text-2xl font-bold text-white mb-3">We Weave The Magic</h3>
+                    <p class="text-purple-200">Our expert dream weavers meticulously craft your dream with precision and artistry.</p>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 p-8 rounded-lg shadow-xl border border-purple-700">
+                    <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center text-white text-3xl font-bold mb-6">3</div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Experience & Enjoy</h3>
+                    <p class="text-purple-200">Receive your dream and awaken refreshed, inspired, and fulfilled.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-extrabold text-white mb-12">What Our Dreamers Say</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-gray-700 p-8 rounded-lg shadow-xl flex flex-col items-center">
+                    <img src="https://images.pexels.com/photos/2567009/pexels-photo-2567009.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dreamer Avatar" class="w-24 h-24 rounded-full object-cover mb-6 border-4 border-purple-500">
+                    <p class="text-purple-100 italic text-lg mb-6">"The 'Flight of the Dragon' lucid dream was absolutely breathtaking! I've never felt so alive and free. Dreamweaver Emporium has changed my nights forever."</p>
+                    <p class="font-bold text-white">- Elara V., Adventurer</p>
+                </div>
+                <div class="bg-gray-700 p-8 rounded-lg shadow-xl flex flex-col items-center">
+                    <img src="https://images.pexels.com/photos/6000557/pexels-photo-6000557.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dreamer Avatar" class="w-24 h-24 rounded-full object-cover mb-6 border-4 border-indigo-500">
+                    <p class="text-purple-100 italic text-lg mb-6">"My custom 'Forest Nymph' slumber dream was pure bliss. I woke up feeling utterly revitalized. The attention to detail was impeccable."</p>
+                    <p class="font-bold text-white">- Orion K., Relaxation Enthusiast</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Subscription Section -->
+    <section class="py-20 bg-gradient-to-br from-purple-900 to-indigo-900 text-center">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <h2 class="text-4xl font-extrabold text-white mb-6">Never Miss a Dream</h2>
+            <p class="text-xl text-purple-200 mb-10">Subscribe to our monthly dream delivery service and receive fresh, curated dreams directly to your subconscious.</p>
+            <form action="#" method="POST" class="flex flex-col sm:flex-row gap-4 justify-center">
+                <input type="email" placeholder="Enter your email for dream delivery" class="flex-grow px-6 py-4 rounded-full bg-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 text-lg border border-transparent focus:border-purple-500" required>
+                <button type="submit" class="px-8 py-4 bg-purple-600 text-white text-xl font-bold rounded-full hover:bg-purple-700 transition duration-300 ease-in-out transform hover:scale-105 shadow-lg">Subscribe Now</button>
+            </form>
+            <p class="text-sm text-purple-300 mt-6">You can unsubscribe at any time. We respect your dream privacy.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 py-12 text-gray-400">
+        <div class="container mx-auto px-4 grid md:grid-cols-4 gap-8">
+            <!-- Brand Info -->
+            <div>
+                <a href="index.html" class="flex items-center space-x-2 mb-4">
+                    <img src="https://images.pexels.com/photos/4505018/pexels-photo-4505018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Dreamweaver Logo" class="h-8 w-8 rounded-full object-cover">
+                    <span class="text-2xl font-bold text-white">Dreamweaver Emporium</span>
+                </a>
+                <p class="text-sm">Crafting your perfect night, one dream at a time. Experience the extraordinary.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-white transition duration-200">Home</a></li>
+                    <li><a href="shop.html" class="hover:text-white transition duration-200">Shop Dreams</a></li>
+                    <li><a href="custom-dream.html" class="hover:text-white transition duration-200">Custom Dream</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-200">Subscription</a></li>
+                </ul>
+            </div>
+
+            <!-- Support -->
+            <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Support</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-white transition duration-200">FAQ</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-200">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-200">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-200">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <!-- Connect -->
+            <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Connect With Us</h4>
+                <div class="flex space-x-4 text-2xl">
+                    <a href="#" class="hover:text-white transition duration-200"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white transition duration-200"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition duration-200"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white transition duration-200"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
+            &copy; 2023 Dreamweaver Emporium. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
