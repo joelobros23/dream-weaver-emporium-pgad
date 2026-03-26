@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Weaver - Shop Dreams</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans leading-normal antialiased">
+
+    <header class="bg-indigo-900 shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-extrabold text-white hover:text-indigo-200 transition duration-300 drop-shadow-md">Dream Weaver</a>
+            <ul class="flex space-x-6">
+                <li><a href="index.html" class="text-lg text-white hover:text-indigo-300 transition duration-300 py-2 px-3 rounded-md">Home</a></li>
+                <li><a href="shop.html" class="text-lg text-indigo-300 font-bold border-b-2 border-indigo-300 pb-1 py-2 px-3 rounded-md bg-indigo-800 bg-opacity-30">Shop Dreams</a></li>
+                <li><a href="custom-dream.html" class="text-lg text-white hover:text-indigo-300 transition duration-300 py-2 px-3 rounded-md">Bespoke Dream</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="py-12">
+        <section class="hero text-center mb-16 px-6">
+            <h1 class="text-6xl md:text-7xl font-extrabold text-indigo-300 mb-6 drop-shadow-lg leading-tight">Explore Our Dream Catalogue</h1>
+            <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-8 leading-relaxed">
+                Dive into a world of curated dreams. From exhilarating adventures to tranquil slumberscapes, find the perfect dream to awaken your spirit.
+            </p>
+            <a href="#categories" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition duration-300 text-lg md:text-xl inline-flex items-center space-x-2">
+                <span>Browse Categories</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 13l-7 7-7-7m14-8l-7 7-7-7"></path></svg>
+            </a>
+        </section>
+
+        <section id="categories" class="container mx-auto px-6 mb-16">
+            <h2 class="text-5xl font-bold text-center text-indigo-400 mb-12 drop-shadow-md">Dream Categories</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Category Card 1: Lucid Adventures -->
+                <div class="bg-indigo-800 rounded-xl shadow-2xl overflow-hidden transform hover:scale-105 transition duration-500 hover:shadow-indigo-500/50 group">
+                    <img src="https://images.pexels.com/photos/812794/pexels-photo-812794.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Misty forest, representing adventure" class="w-full h-64 object-cover object-center group-hover:scale-110 transition duration-500">
+                    <div class="p-6">
+                        <h3 class="text-3xl font-bold text-white mb-3 group-hover:text-indigo-200 transition duration-300">Lucid Adventures</h3>
+                        <p class="text-gray-300 mb-4">Command your own narratives, explore impossible realms, and face epic quests.</p>
+                        <a href="#" class="text-indigo-300 hover:text-indigo-100 font-semibold flex items-center transition duration-300">
+                            Discover More
+                            <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category Card 2: Relaxing Slumberscapes -->
+                <div class="bg-indigo-800 rounded-xl shadow-2xl overflow-hidden transform hover:scale-105 transition duration-500 hover:shadow-indigo-500/50 group">
+                    <img src="https://images.pexels.com/photos/6630320/pexels-photo-6630320.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Serene clouds, representing relaxation" class="w-full h-64 object-cover object-center group-hover:scale-110 transition duration-500">
+                    <div class="p-6">
+                        <h3 class="text-3xl font-bold text-white mb-3 group-hover:text-indigo-200 transition duration-300">Relaxing Slumberscapes</h3>
+                        <p class="text-gray-300 mb-4">Gentle breezes, tranquil waters, and serene landscapes for ultimate peace.</p>
+                        <a href="#" class="text-indigo-300 hover:text-indigo-100 font-semibold flex items-center transition duration-300">
+                            Discover More
+                            <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category Card 3: Skill & Learning Dreams -->
+                <div class="bg-indigo-800 rounded-xl shadow-2xl overflow-hidden transform hover:scale-105 transition duration-500 hover:shadow-indigo-500/50 group">
+                    <img src="https://images.pexels.com/photos/4276369/pexels-photo-4276369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Nebula and stars, representing discovery" class="w-full h-64 object-cover object-center group-hover:scale-110 transition duration-500">
+                    <div class="p-6">
+                        <h3 class="text-3xl font-bold text-white mb-3 group-hover:text-indigo-200 transition duration-300">Skill & Learning Dreams</h3>
+                        <p class="text-gray-300 mb-4">Practice new skills, master languages, or solve complex problems in your sleep.</p>
+                        <a href="#" class="text-indigo-300 hover:text-indigo-100 font-semibold flex items-center transition duration-300">
+                            Discover More
+                            <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                 <!-- Category Card 4: Creative Spark Dreams -->
+                 <div class="bg-indigo-800 rounded-xl shadow-2xl overflow-hidden transform hover:scale-105 transition duration-500 hover:shadow-indigo-500/50 group">
+                    <img src="https://images.pexels.com/photos/2567009/pexels-photo-2567009.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Abstract colorful swirls, representing creativity" class="w-full h-64 object-cover object-center group-hover:scale-110 transition duration-500">
+                    <div class="p-6">
+                        <h3 class="text-3xl font-bold text-white mb-3 group-hover:text-indigo-200 transition duration-300">Creative Spark Dreams</h3>
+                        <p class="text-gray-300 mb-4">Unleash your inner artist, find new perspectives, and spark innovative ideas.</p>
+                        <a href="#" class="text-indigo-300 hover:text-indigo-100 font-semibold flex items-center transition duration-300">
+                            Discover More
+                            <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category Card 5: Fantasy & Sci-Fi Realms -->
+                <div class="bg-indigo-800 rounded-xl shadow-2xl overflow-hidden transform hover:scale-105 transition duration-500 hover:shadow-indigo-500/50 group">
+                    <img src="https://images.pexels.com/photos/1632784/pexels-photo-1632784.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Magical forest path, representing fantasy" class="w-full h-64 object-cover object-center group-hover:scale-110 transition duration-500">
+                    <div class="p-6">
+                        <h3 class="text-3xl font-bold text-white mb-3 group-hover:text-indigo-200 transition duration-300">Fantasy & Sci-Fi Realms</h3>
+                        <p class="text-gray-300 mb-4">Journey to mythical lands, futuristic cities, or alien worlds.</p>
+                        <a href="#" class="text-indigo-300 hover:text-indigo-100 font-semibold flex items-center transition duration-300">
+                            Discover More
+                            <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Category Card 6: Sweet Dreams for Kids -->
+                <div class="bg-indigo-800 rounded-xl shadow-2xl overflow-hidden transform hover:scale-105 transition duration-500 hover:shadow-indigo-500/50 group">
+                    <img src="https://images.pexels.com/photos/6000557/pexels-photo-6000557.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Child sleeping peacefully, representing kids dreams" class="w-full h-64 object-cover object-center group-hover:scale-110 transition duration-500">
+                    <div class="p-6">
+                        <h3 class="text-3xl font-bold text-white mb-3 group-hover:text-indigo-200 transition duration-300">Sweet Dreams for Kids</h3>
+                        <p class="text-gray-300 mb-4">Whimsical stories and friendly characters for a peaceful children's sleep.</p>
+                        <a href="#" class="text-indigo-300 hover:text-indigo-100 font-semibold flex items-center transition duration-300">
+                            Discover More
+                            <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-6 mb-16 text-center">
+            <h2 class="text-5xl font-bold text-indigo-400 mb-8 drop-shadow-md">Can't Find Your Dream?</h2>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Our bespoke dream weavers are ready to craft a unique dream tailored specifically to your desires and imagination.
+            </p>
+            <a href="custom-dream.html" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 px-10 rounded-full shadow-lg transform hover:scale-105 transition duration-300 text-xl inline-flex items-center space-x-2">
+                <span>Request a Bespoke Dream</span>
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+            </a>
+        </section>
+
+        <section class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold text-indigo-400 mb-8 drop-shadow-md">Monthly Dream Deliveries</h2>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Subscribe to our dream delivery service and receive fresh, high-quality dreams delivered directly to your subconscious every month. A new adventure awaits!
+            </p>
+            <a href="#" class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-4 px-10 rounded-full shadow-lg transform hover:scale-105 transition duration-300 text-xl inline-flex items-center space-x-2">
+                <span>Subscribe Now</span>
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </a>
+        </section>
+    </main>
+
+    <footer class="bg-indigo-950 text-gray-400 py-10 mt-16 border-t border-indigo-800">
+        <div class="container mx-auto px-6 text-center">
+            <p class="mb-4">&copy; 2023 Dream Weaver. All rights reserved. Crafting your perfect night.</p>
+            <div class="flex flex-wrap justify-center space-x-4 md:space-x-6 text-sm md:text-base">
+                <a href="index.html" class="hover:text-white transition duration-300">Home</a>
+                <a href="shop.html" class="hover:text-white transition duration-300">Shop</a>
+                <a href="custom-dream.html" class="hover:text-white transition duration-300">Bespoke</a>
+                <a href="#" class="hover:text-white transition duration-300">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition duration-300">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
